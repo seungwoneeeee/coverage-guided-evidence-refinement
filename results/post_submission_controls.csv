@@ -1,0 +1,11 @@
+source,dataset,n_questions,repair_mode,repair_max_subquestions,repair_document_budget,EM,F1,repair_applied_questions,repair_query_attempts,repair_documents_added
+control_2wiki_baseline_400.json,2wiki,400,none,2,1,0.2675,0.31225413219821113,0,0,0
+control_2wiki_local_400.json,2wiki,400,local,2,1,0.265,0.3116648464839254,142,142,103
+control_2wiki_local_rmax3_rbudget2_400.json,2wiki,400,local,3,2,0.265,0.3116648464839254,142,142,195
+control_2wiki_uniform_400.json,2wiki,400,uniform,2,1,0.2725,0.3213037908728698,224,442,180
+control_2wiki_uniform_matched_400.json,2wiki,400,uniform_matched,2,1,0.2675,0.3119148464839254,142,142,101
+control_hotpotqa_baseline_400.json,hotpotqa,400,none,2,1,0.285,0.3778222957597957,0,0,0
+control_hotpotqa_local_400.json,hotpotqa,400,local,2,1,0.2925,0.3808032176157176,101,105,67
+control_hotpotqa_local_rmax3_rbudget2_400.json,hotpotqa,400,local,3,2,0.2925,0.3808032176157176,101,105,124
+control_hotpotqa_uniform_400.json,hotpotqa,400,uniform,2,1,0.29,0.39052484321234326,289,444,227
+control_hotpotqa_uniform_matched_400.json,hotpotqa,400,uniform_matched,2,1,0.2925,0.38505321761571765,101,105,63

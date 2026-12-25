@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.DS_Store
+
+# Local experiment material must never enter Git history.
+data/
+models/
+checkpoints/
+artifacts/
+outputs/
+*.log
+*.details.txt
+*.audit.jsonl
+*.jsonl
+*.docx
+*.zip
+*.ckpt
+*.pt
+*.pth
+*.safetensors

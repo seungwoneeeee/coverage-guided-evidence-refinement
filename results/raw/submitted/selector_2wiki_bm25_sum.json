@@ -1,0 +1,26 @@
+[
+  {
+    "mode": "retrieval_aug",
+    "policy": "model",
+    "subq_set": "flagged",
+    "cov_mode": "bm25_sum",
+    "alpha": 0.1,
+    "q_topk": 10,
+    "subq_topk": 10,
+    "final_k": 5,
+    "n_questions": 12576,
+    "EM": 0.23695928753180662,
+    "F1": 0.28948749543897206,
+    "Precision": 0.29254101036159,
+    "Recall": 0.2970603177127509,
+    "retrieve_rate": 0.3959699955875864,
+    "retrieve_calls": 13461,
+    "total_steps": 33995,
+    "avg_docs_per_retrieve": 4.758710348413937,
+    "final_retrieve_calls": 12576,
+    "avg_docs_final_retrieve": 2.7267016539440205,
+    "aug_query_calls": 41533,
+    "missing_plan": 0,
+    "filter_unresolved": false
+  }
+]

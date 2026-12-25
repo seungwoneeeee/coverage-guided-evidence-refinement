@@ -1,0 +1,14 @@
+[
+  {
+    "mode": "baseline_q_bm25",
+    "n_questions": 12576,
+    "EM": 0.22686068702290077,
+    "F1": 0.27611145288565886,
+    "retrieve_rate": 0.0,
+    "retrieve_calls": 0,
+    "total_steps": 0,
+    "avg_docs_per_retrieve": 0.0,
+    "final_retrieve_calls": 12576,
+    "avg_docs_final_retrieve": 3.100349872773537
+  }
+]

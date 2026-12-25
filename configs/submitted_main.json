@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "title": "Coverage-Based Evidence Selection with Selective Evidence Refinement for Multi-Hop Question Answering",
+  "datasets": {
+    "hotpotqa": {
+      "split": "fullwiki_dev",
+      "n_questions": 7405
+    },
+    "2wiki": {
+      "split": "dev",
+      "n_questions": 12576
+    }
+  },
+  "pipeline": {
+    "cli_mode": "retrieval_aug",
+    "result_mode": "retrieval_aug_v2_hybrid",
+    "decomposer": "fixed_sft_decomposer",
+    "policy": "model",
+    "subq_set": "flagged",
+    "retriever": "bm25",
+    "topk": 20,
+    "max_docs": 5,
+    "max_state_chars": 1200,
+    "answer_max_tokens": 32
+  },
+  "selector": {
+    "candidate_pool_source": "step_retrieval",
+    "method": "greedy_cover",
+    "subq_topk": 10,
+    "original_question_topk": 10,
+    "final_k": 5,
+    "alpha": 0.1,
+    "final_use_state": false
+  },
+  "repair": {
+    "mode": "local",
+    "subq_topk": 10,
+    "max_subquestions": 2,
+    "rewrite": "answer_anchor",
+    "gate": "none",
+    "document_budget": 1,
+    "keep_final_k": true
+  },
+  "budget_scope": "The final answer always receives at most five documents. This is not an equal retrieval-call budget.",
+  "runtime_inputs": [
+    "dataset JSON/JSONL",
+    "frozen plan cache",
+    "resolved plan cache",
+    "OpenAI-compatible local model endpoint",
+    "Elasticsearch Wikipedia index"
+  ]
+}
